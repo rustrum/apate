@@ -3,6 +3,7 @@ ignore = [
     # Should be fixed in next big rhai releases
     "RUSTSEC-2026-0249",
     # Could be fixed with next actix-web/tokio-rustls updates
+    "RUSTSEC-2026-0594",
     "RUSTSEC-2025-0010",
     "RUSTSEC-2026-0258",
     #

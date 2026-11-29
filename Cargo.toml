@@ -5,7 +5,7 @@ edition = "2024"
 homepage = "https://github.com/rustrum/apate"
 repository = "https://github.com/rustrum/apate.git"
 license-file = "LICENSE-TERMS"
-description = "API mocking server & rust unit tests library server to mock HTTP endpoints. Use TOML based DSL with Jinja templeas and Rhai scripting."
+description = "HTTP mocking server & unit tests library to mock API endpoints. Utilize TOML based DSL with Jinja templeas and Rhai scripting for complex logic."
 keywords = ["api", "rest", "mock", "http", "testing"]
 
 [[bin]]

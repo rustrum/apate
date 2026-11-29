@@ -14,7 +14,7 @@
 </p>
 
 
-An API prototyping and mocking server whose main purpose is to help with integration and end-to-end testing.
+An HTTP mocking and API prototyping server to help with integration and end-to-end testing.
 The project is named after Apate - the goddess and personification of deceit.
 
 🚀 Project is stable.
@@ -59,6 +59,8 @@ then you should go to [Apate concise AI docs](./README-AI.md).
 
 ## Install and run Apate server
 
+CI is building [binary releases](https://github.com/rustrum/apate/releases) for various platforms.
+
 ### Build from sources via cargo
 
 If you have `cargo` installed, run `cargo install apate`.
@@ -101,6 +103,17 @@ brew trust rustrum/releases # you can trust me for sure
 brew install apate # this will install the binary
 ```
 
+### Windows via Scoop
+
+First of all you need to have [Scoop package manager](https://scoop.sh) installed.
+Then you need to run next PowerShell commands:
+
+```powershell
+# You need to add Scoop bucket first
+scoop bucket add rustrum https://github.com/rustrum/scoop
+# Then install app
+scoop install apate 
+```
 
 ## Apate server configuration
 
